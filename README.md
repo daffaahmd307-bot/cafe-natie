@@ -4,10 +4,10 @@ Website kedai kopi dan bakery **Cafe Natie** (Project 1) beserta CRUD API-nya (P
 
 | Identitas | |
 |---|---|
-| NPM | [NPM] |
-| Nama Mahasiswa | [NAMA MAHASISWA] |
-| Kelas | [KELAS] |
-| Mata kuliah | Pemrograman Web 1 (TIF RP 24 CID B) |
+| NPM | [24552011307] |
+| Nama Mahasiswa | [Daffa Ahmad Al-Fajri] |
+| Kelas | [TIF RP 24B CID] |
+| Mata kuliah | Pemrograman Web 1 |
 
 ## Cara menjalankan
 Butuh Node.js 18+.
