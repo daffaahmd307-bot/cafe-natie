@@ -32,12 +32,12 @@ Buka http://localhost:3000 (website) dan http://localhost:3000/api/menu (API). P
 `menu.html` memeriksa sesi saat dibuka. Tanpa login, pengguna dialihkan ke `login.html`.
 
 ### Screenshot Project 1
-01-beranda.png
-02-registrasi-validasi.png
-03-login-validasi.png
-04-menu.png
-05-keranjang.png
-06-mobile-beranda.png
+(screenshots/01-beranda.png)
+(screenshots/02-registrasi-validasi.png)
+(screenshots/03-login-validasi.png)
+(screenshots/04-menu.png)
+(screenshots/05-keranjang.png)
+(screenshots/06-mobile-beranda.png)
 
 ## Project 2 — CRUD API
 Resource `menu` dan `info` (CORS aktif).
