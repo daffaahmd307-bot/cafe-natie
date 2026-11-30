@@ -1,0 +1,15 @@
+meta {
+  name: Get All Informasi
+  type: http
+  seq: 9
+}
+
+get {
+  url: http://localhost:3000/api/info
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+}

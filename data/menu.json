@@ -1,0 +1,14 @@
+[
+{"id":1,"nama":"Es Kopi Karamel Natie","kategori":"Signature Coffee","harga":28000,"emoji":"🧋","gambar":"images/signature.jpg","pos":"30% center","deskripsi":"Espresso, susu segar, sirup karamel buatan sendiri, dan whipped cream. Menu paling dicari di Cafe Natie."},
+{"id":2,"nama":"Natie Aren Latte","kategori":"Signature Coffee","harga":26000,"emoji":"🥛","gambar":"images/Aren Latte.jpg","pos":"30% center","deskripsi":"Latte dengan gula aren pilihan. Manis lembut, cocok diminum pagi atau sore."},
+{"id":3,"nama":"Natie Cold Cloud","kategori":"Signature Coffee","harga":30000,"emoji":"🥤","gambar":"images/Cold Cloud.jpg","pos":"30% center","deskripsi":"Kopi dingin dengan foam susu tebal di atasnya. Segar dan creamy."},
+{"id":4,"nama":"Espresso","kategori":"Manual Brew & Espresso","harga":18000,"emoji":"☕","gambar":"images/Espresso.jpg","pos":"30% center","deskripsi":"Single shot espresso dari biji blend rumah kami: cokelat, karamel, dan sedikit asam buah."},
+{"id":5,"nama":"V60 Single Origin","kategori":"Manual Brew & Espresso","harga":32000,"emoji":"☕","gambar":"images/V60 coffee.jpg","pos":"30% center","deskripsi":"Seduhan manual dari biji single origin Jawa Barat. Rasa bersih dengan aroma floral."},
+{"id":6,"nama":"Flat White","kategori":"Manual Brew & Espresso","harga":27000,"emoji":"☕","gambar":"images/Flat White.jpg","pos":"30% center","deskripsi":"Double espresso dengan susu steam tipis. Rasa kopinya lebih terasa dibanding latte."},
+{"id":7,"nama":"Matcha Latte","kategori":"Non-Coffee & Matcha","harga":28000,"emoji":"🍵","gambar":"images/Matcha Latte.jpg","pos":"30% center","deskripsi":"Matcha premium dengan susu segar. Pilihan untuk kamu yang ingin ngafe tanpa kopi."},
+{"id":8,"nama":"Chocolate Hazelnut","kategori":"Non-Coffee & Matcha","harga":26000,"emoji":"🍫","gambar":"images/Chocolate Hazelnut.jpg","pos":"30% center","deskripsi":"Cokelat pekat dengan sirup hazelnut dan susu. Hangat dan manis."},
+{"id":9,"nama":"Butter Croissant","kategori":"Pastry & Bakery","harga":24000,"emoji":"🥐","gambar":"images/signature.jpg","pos":"80% center","deskripsi":"Croissant berlapis yang dipanggang setiap pagi. Renyah di luar, lembut di dalam."},
+{"id":10,"nama":"Pain au Chocolat","kategori":"Pastry & Bakery","harga":27000,"emoji":"🥐","gambar":"images/pain au Chocolat.jpg","pos":"30% center","deskripsi":"Pastry mentega dengan dua batang cokelat hitam di dalamnya."},
+{"id":11,"nama":"Avocado Toast","kategori":"Light Bites","harga":38000,"emoji":"🥑","gambar":"images/Avocado Toast.jpg","pos":"30% center","deskripsi":"Roti sourdough, alpukat, telur, dan sedikit chili flakes."},
+{"id":12,"nama":"Chicken Panini","kategori":"Light Bites","harga":42000,"emoji":"🥪","gambar":"images/Chicken Panini.jpg","pos":"30% center","deskripsi":"Panini ayam panggang, keju mozzarella, dan saus pesto."}
+]

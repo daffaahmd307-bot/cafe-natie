@@ -1,0 +1,19 @@
+meta {
+  name: Update Harga (PATCH)
+  type: http
+  seq: 5
+}
+
+patch {
+  url: http://localhost:3000/api/menu/1
+  body: json
+  auth: none
+}
+
+body:json {
+  {"harga":30000}
+}
+
+assert {
+  res.status: eq 200
+}

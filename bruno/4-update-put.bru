@@ -1,0 +1,19 @@
+meta {
+  name: Update Menu (PUT)
+  type: http
+  seq: 4
+}
+
+put {
+  url: http://localhost:3000/api/menu/1
+  body: json
+  auth: none
+}
+
+body:json {
+  {"nama":"Kopi Tubruk","kategori":"Manual Brew & Espresso","harga":15000,"emoji":"☕","deskripsi":"Kopi tubruk khas dengan ampas halus."}
+}
+
+assert {
+  res.status: eq 200
+}
