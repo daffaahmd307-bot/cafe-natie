@@ -32,7 +32,7 @@ Buka http://localhost:3000 (website) dan http://localhost:3000/api/menu (API). P
 `menu.html` memeriksa sesi saat dibuka. Tanpa login, pengguna dialihkan ke `login.html`.
 
 ### Screenshot Project 1
-(screenshots/01-beranda.png)
+![Foto](screenshots/01-beranda.png)
 (screenshots/02-registrasi-validasi.png)
 (screenshots/03-login-validasi.png)
 (screenshots/04-menu.png)
