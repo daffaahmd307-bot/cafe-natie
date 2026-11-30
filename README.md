@@ -32,7 +32,12 @@ Buka http://localhost:3000 (website) dan http://localhost:3000/api/menu (API). P
 `menu.html` memeriksa sesi saat dibuka. Tanpa login, pengguna dialihkan ke `login.html`.
 
 ### Screenshot Project 1
-<!-- Sisipkan: halaman utama, detail informasi, login, registrasi, menu utama -->
+01-beranda.png
+02-registrasi-validasi.png
+03-login-validasi.png
+04-menu.png
+05-keranjang.png
+06-mobile-beranda.png
 
 ## Project 2 — CRUD API
 Resource `menu` dan `info` (CORS aktif).
@@ -54,7 +59,15 @@ Endpoint yang sama tersedia di `/api/info` (wajib: `judul`, `kategori`, `isi`). 
 3. Jalankan request satu per satu atau **Run Collection**. Setiap request punya assert status.
 
 ### Screenshot hasil uji API
-<!-- Sisipkan screenshot Bruno: Get All, Get By ID, Create, Update, Delete, 400, 404 -->
+01-api-get-all-menu.png
+02-api-get-menu-by id.png
+03-api-create-menu.png
+04-api-update-menu.png
+05-api-update-harga.png
+06-api-delete-menu.png
+07-api-400.png
+08-api-404.png
+09-api-all-information.png
 
 ## Struktur folder
 ```
