@@ -33,11 +33,11 @@ Buka http://localhost:3000 (website) dan http://localhost:3000/api/menu (API). P
 
 ### Screenshot Project 1
 ![Foto](screenshots/01-beranda.png)
-(screenshots/02-registrasi-validasi.png)
-(screenshots/03-login-validasi.png)
-(screenshots/04-menu.png)
-(screenshots/05-keranjang.png)
-(screenshots/06-mobile-beranda.png)
+![Foto](screenshots/02-registrasi-validasi.png)
+![Foto](screenshots/03-login-validasi.png)
+![Foto](screenshots/04-menu.png)
+![Foto](screenshots/05-keranjang.png)
+![Foto](screenshots/06-mobile-beranda.png)
 
 ## Project 2 — CRUD API
 Resource `menu` dan `info` (CORS aktif).
@@ -59,15 +59,15 @@ Endpoint yang sama tersedia di `/api/info` (wajib: `judul`, `kategori`, `isi`). 
 3. Jalankan request satu per satu atau **Run Collection**. Setiap request punya assert status.
 
 ### Screenshot hasil uji API
-01-api-get-all-menu.png
-02-api-get-menu-by id.png
-03-api-create-menu.png
-04-api-update-menu.png
-05-api-update-harga.png
-06-api-delete-menu.png
-07-api-400.png
-08-api-404.png
-09-api-all-information.png
+![Foto](screenshots/01-api-get-all-menu.png)
+![Foto](screenshots/02-api-get-menu-by-id.png)
+![Foto](screenshots/03-api-create-menu.png)
+![Foto](screenshots/04-api-update-menu.png)
+![Foto](screenshots/05-api-update-harga.png)
+![Foto](screenshots/06-api-delete-menu.png)
+![Foto](screenshots/07-api-400.png)
+![Foto](screenshots/08-api-404.png)
+![Foto](screenshots/09-api-all-information.png)
 
 ## Struktur folder
 ```
